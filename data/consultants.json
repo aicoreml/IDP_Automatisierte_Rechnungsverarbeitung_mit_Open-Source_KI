@@ -1,0 +1,422 @@
+[
+  {
+    "id": "CV001",
+    "name": "Markus Berger",
+    "title": "Senior SAP FICO Consultant",
+    "years_experience": 12,
+    "location": "Frankfurt, Germany",
+    "languages": ["German", "English"],
+    "skills": {
+      "SAP Modules": ["FI", "CO", "S/4HANA Finance", "BPC", "FI-AA", "Central Finance"],
+      "Technical": ["SAP HANA", "ABAP", "Fiori"],
+      "Project/Architecture": ["Finance Transformation", "S/4HANA Migration", "Group Reporting"],
+      "Tools": ["SAP BPC", "SAC", "BTP"]
+    },
+    "certifications": ["SAP Certified Application Associate - Financial Accounting", "SAP S/4HANA Finance"],
+    "experience": [
+      {"role": "Lead FICO Consultant", "company": "Deutsche Bank", "highlights": ["Led S/4HANA Finance migration", "Implemented Central Finance hub"]},
+      {"role": "Senior FICO Consultant", "company": "Siemens", "highlights": ["CO-PA redesign", "BPC consolidation"]}
+    ],
+    "education": "MSc Finance, University of Frankfurt",
+    "summary": "Experienced SAP FICO consultant specializing in S/4HANA Finance transformations and Central Finance implementations."
+  },
+  {
+    "id": "CV002",
+    "name": "Priya Nair",
+    "title": "SAP SuccessFactors Consultant",
+    "years_experience": 8,
+    "location": "London, UK",
+    "languages": ["English", "Hindi"],
+    "skills": {
+      "SAP Modules": ["HCM", "EC", "Payroll", "IAS", "IPS", "SuccessFactors"],
+      "Technical": ["SAML", "SCIM", "REST APIs", "OAuth"],
+      "Project/Architecture": ["Identity Management", "Cloud Integration", "Employee Central Migration"],
+      "Tools": ["SAP IAS", "SAP IPS", "Boomi"]
+    },
+    "certifications": ["SAP SuccessFactors Employee Central", "SAP Identity Authentication Service"],
+    "experience": [
+      {"role": "SuccessFactors Consultant", "company": "HSBC", "highlights": ["EC global rollout", "IAS/IPS integration"]},
+      {"role": "HCM Analyst", "company": "Accenture", "highlights": ["Payroll harmonization", "Identity management setup"]}
+    ],
+    "education": "BSc Computer Science, Mumbai University",
+    "summary": "SuccessFactors specialist with deep expertise in Employee Central, IAS/IPS, and identity management integrations."
+  },
+  {
+    "id": "CV003",
+    "name": "Jan Kowalski",
+    "title": "SAP BW/4HANA & Analytics Architect",
+    "years_experience": 10,
+    "location": "Warsaw, Poland",
+    "languages": ["Polish", "English", "German"],
+    "skills": {
+      "SAP Modules": ["BW", "BW/4HANA", "Datasphere", "SAC", "HANA"],
+      "Technical": ["SQL", "Python", "Data Modeling", "ETL"],
+      "Project/Architecture": ["Data Warehouse Migration", "Analytics Architecture", "Cloud Data Integration"],
+      "Tools": ["SAP Datasphere", "SAC", "Snowflake", "HANA Cloud"]
+    },
+    "certifications": ["SAP BW/4HANA Data Modeling", "SAP Datasphere"],
+    "experience": [
+      {"role": "BW Architect", "company": "PKN Orlen", "highlights": ["BW/4HANA conversion", "Datasphere implementation"]},
+      {"role": "BI Consultant", "company": "Capgemini", "highlights": ["SAC planning rollout", "Snowflake integration"]}
+    ],
+    "education": "MSc Information Systems, Warsaw University of Technology",
+    "summary": "Analytics architect specializing in BW/4HANA migrations, Datasphere, and modern cloud data platforms."
+  },
+  {
+    "id": "CV004",
+    "name": "Sophie Müller",
+    "title": "SAP SD/MM Consultant",
+    "years_experience": 3,
+    "location": "Munich, Germany",
+    "languages": ["German", "English"],
+    "skills": {
+      "SAP Modules": ["SD", "MM", "S/4HANA Procurement", "S/4HANA Sales"],
+      "Technical": ["Fiori", "ABAP Basics", "IDoc"],
+      "Project/Architecture": ["Procurement Processes", "Order-to-Cash", "Source-to-Pay"],
+      "Tools": ["SAP Fiori", "SAP GUI", "Solution Manager"]
+    },
+    "certifications": ["SAP S/4HANA Sales", "SAP S/4HANA Procurement"],
+    "experience": [
+      {"role": "SD/MM Consultant", "company": "BMW", "highlights": ["Fiori UX rollout", "S/4HANA procurement support"]},
+      {"role": "Junior Consultant", "company": "Deloitte", "highlights": ["SD configuration", "MM master data"]}
+    ],
+    "education": "BSc Business Informatics, TU Munich",
+    "summary": "Junior SD/MM consultant with hands-on S/4HANA experience and strong Fiori configuration skills."
+  },
+  {
+    "id": "CV005",
+    "name": "Carlos Mendes",
+    "title": "SAP Basis & BTP Architect",
+    "years_experience": 15,
+    "location": "Lisbon, Portugal",
+    "languages": ["Portuguese", "English", "Spanish"],
+    "skills": {
+      "SAP Modules": ["Basis", "BTP", "HANA", "Web Dispatcher", "Solution Manager"],
+      "Technical": ["Linux", "Windows Server", "Kubernetes", "Docker", "CI/CD"],
+      "Project/Architecture": ["System Migration", "Cloud Architecture", "RISE with SAP", "Performance Tuning"],
+      "Tools": ["SAP BTP", "HANA Cockpit", "ChaRM", "Terraform"]
+    },
+    "certifications": ["SAP Certified Technology Associate - System Administration", "SAP BTP Architect"],
+    "experience": [
+      {"role": "Basis Architect", "company": "NOS Communications", "highlights": ["RISE migration", "BTP landscape setup"]},
+      {"role": "Senior Basis Consultant", "company": "EY", "highlights": ["HANA migration", "Solution Manager 7.2 rollout"]}
+    ],
+    "education": "MSc Computer Engineering, IST Lisbon",
+    "summary": "Senior Basis architect with extensive RISE and BTP experience, specializing in cloud migrations and DevOps."
+  },
+  {
+    "id": "CV006",
+    "name": "Elena Hoffmann",
+    "title": "SAP MM/EWM Consultant",
+    "years_experience": 9,
+    "location": "Hamburg, Germany",
+    "languages": ["German", "English"],
+    "skills": {
+      "SAP Modules": ["MM", "EWM", "WM", "S/4HANA Procurement", "S/4HANA Logistics"],
+      "Technical": ["IDoc", "EDI", "RF Configuration"],
+      "Project/Architecture": ["Warehouse Automation", "Procurement Transformation", "Logistics Integration"],
+      "Tools": ["SAP EWM", "SAP TM", "MFS", "SAP Fiori"]
+    },
+    "certifications": ["SAP S/4HANA Procurement", "SAP EWM"],
+    "experience": [
+      {"role": "EWM Lead", "company": "Otto Group", "highlights": ["EWM 9.5 implementation", "RF scanner integration"]},
+      {"role": "MM Consultant", "company": "Lufthansa Technik", "highlights": ["MM MRO setup", "Procurement optimization"]}
+    ],
+    "education": "BSc Supply Chain Management, University of Hamburg",
+    "summary": "MM/EWM specialist with strong warehouse automation and procurement transformation experience."
+  },
+  {
+    "id": "CV007",
+    "name": "Liam O'Brien",
+    "title": "SAP IBP/APO Consultant",
+    "years_experience": 11,
+    "location": "Dublin, Ireland",
+    "languages": ["English", "German"],
+    "skills": {
+      "SAP Modules": ["IBP", "APO", "DP", "SNP", "PPDS", "MM", "SD"],
+      "Technical": ["Time Series Forecasting", "Optimization Algorithms", "Integration"],
+      "Project/Architecture": ["Demand Planning", "Supply Planning", "S&OP Implementation"],
+      "Tools": ["SAP IBP", "SAP APO", "Excel Add-in", "Fiori Planning"]
+    },
+    "certifications": ["SAP IBP for Demand", "SAP IBP for Supply and Response"],
+    "experience": [
+      {"role": "IBP Architect", "company": "Diageo", "highlights": ["Global IBP rollout", "Demand sensing implementation"]},
+      {"role": "APO Consultant", "company": "GSK", "highlights": ["APO to IBP migration", "S&OP process design"]}
+    ],
+    "education": "MSc Operations Research, Trinity College Dublin",
+    "summary": "Planning specialist with deep IBP and APO expertise, focusing on demand/supply planning and S&OP."
+  },
+  {
+    "id": "CV008",
+    "name": "Fatima Al-Rashid",
+    "title": "SAP PP/QM Consultant",
+    "years_experience": 7,
+    "location": "Dubai, UAE",
+    "languages": ["Arabic", "English"],
+    "skills": {
+      "SAP Modules": ["PP", "QM", "MM", "PM", "S/4HANA Manufacturing"],
+      "Technical": ["MES Integration", "IoT", "Quality Inspection"],
+      "Project/Architecture": ["Discrete Manufacturing", "Process Manufacturing", "Quality Management"],
+      "Tools": ["SAP ME", "SAP MII", "QIM", "Fiori"]
+    },
+    "certifications": ["SAP S/4HANA Manufacturing", "SAP Quality Management"],
+    "experience": [
+      {"role": "PP/QM Consultant", "company": "Emirates Global Aluminium", "highlights": ["PP-PI implementation", "QM inspection lot automation"]},
+      {"role": "Manufacturing Analyst", "company": "SABIC", "highlights": ["MES integration", "Production scheduling optimization"]}
+    ],
+    "education": "BSc Industrial Engineering, American University of Sharjah",
+    "summary": "PP/QM consultant specializing in process manufacturing and quality management in heavy industries."
+  },
+  {
+    "id": "CV009",
+    "name": "Thomas Baumann",
+    "title": "SAP ABAP/Fiori Developer",
+    "years_experience": 10,
+    "location": "Berlin, Germany",
+    "languages": ["German", "English"],
+    "skills": {
+      "SAP Modules": ["ABAP", "Fiori/UI5", "RAP", "BTP CAP", "OData"],
+      "Technical": ["JavaScript", "TypeScript", "Node.js", "Cloud Application Programming"],
+      "Project/Architecture": ["Custom Development", "Fiori Apps", "BTP Extensions", "Side-by-Side Extensions"],
+      "Tools": ["BAS", "ADT", "WebIDE", "VS Code"]
+    },
+    "certifications": ["SAP Certified Development Associate - ABAP", "SAP Fiori Application Developer"],
+    "experience": [
+      {"role": "Lead ABAP Developer", "company": "Zalando", "highlights": ["RAP-based Fiori apps", "BTP CAP microservices"]},
+      {"role": "Senior ABAP Consultant", "company": "SAP", "highlights": ["S/4HANA extensibility", "OData services"]}
+    ],
+    "education": "BSc Computer Science, Humboldt University Berlin",
+    "summary": "Full-stack ABAP/Fiori developer with expertise in RAP, BTP CAP, and modern side-by-side extensions."
+  },
+  {
+    "id": "CV010",
+    "name": "Anika Svensson",
+    "title": "SAP Ariba/Procurement Consultant",
+    "years_experience": 6,
+    "location": "Stockholm, Sweden",
+    "languages": ["Swedish", "English"],
+    "skills": {
+      "SAP Modules": ["Ariba", "MM", "S/4HANA Procurement", "SRM"],
+      "Technical": ["CIG", "API Integration", "Punchout"],
+      "Project/Architecture": ["Source-to-Pay", "Supplier Management", "Contract Management"],
+      "Tools": ["SAP Ariba", "SAP Fieldglass", "SAP Concur"]
+    },
+    "certifications": ["SAP Ariba Procurement", "SAP Ariba Sourcing"],
+    "experience": [
+      {"role": "Ariba Consultant", "company": "Ericsson", "highlights": ["Ariba Network rollout", "CIG integration"]},
+      {"role": "Procurement Analyst", "company": "H&M", "highlights": ["Sourcing optimization", "Supplier onboarding"]}
+    ],
+    "education": "MSc Supply Chain Management, Stockholm School of Economics",
+    "summary": "Ariba specialist with strong source-to-pay and supplier management implementation experience."
+  },
+  {
+    "id": "CV011",
+    "name": "Rafael Santos",
+    "title": "SAP TM/EWM Consultant",
+    "years_experience": 8,
+    "location": "São Paulo, Brazil",
+    "languages": ["Portuguese", "English", "Spanish"],
+    "skills": {
+      "SAP Modules": ["TM", "EWM", "MM", "SD", "GTS"],
+      "Technical": ["Freight Calculation", "Route Planning", "Carrier Integration"],
+      "Project/Architecture": ["Transportation Planning", "Warehouse Integration", "Global Trade"],
+      "Tools": ["SAP TM", "SAP EWM", "SAP GTS", "SAP Logistics Business Network"]
+    },
+    "certifications": ["SAP Transportation Management", "SAP EWM"],
+    "experience": [
+      {"role": "TM Lead", "company": "Ambev", "highlights": ["TM 9.5 implementation", "Carrier integration"]},
+      {"role": "Logistics Consultant", "company": "JBS", "highlights": ["EWM-TM integration", "GTS compliance"]}
+    ],
+    "education": "BSc Logistics, Fundação Getulio Vargas",
+    "summary": "TM/EWM consultant specializing in transportation planning, freight management, and warehouse integration."
+  },
+  {
+    "id": "CV012",
+    "name": "Yuki Tanaka",
+    "title": "SAP PS/PPM Consultant",
+    "years_experience": 9,
+    "location": "Tokyo, Japan",
+    "languages": ["Japanese", "English"],
+    "skills": {
+      "SAP Modules": ["PS", "PPM", "FI", "CO", "MM"],
+      "Technical": ["WBS Management", "Investment Planning", "Resource Management"],
+      "Project/Architecture": ["Capital Projects", "Project Portfolio Management", "Investment Control"],
+      "Tools": ["SAP PPM", "SAP PS", "SAP Portfolio Management", "Fiori"]
+    },
+    "certifications": ["SAP Project Systems", "SAP Portfolio and Project Management"],
+    "experience": [
+      {"role": "PS Consultant", "company": "Toyota", "highlights": ["PS global template", "WBS standardization"]},
+      {"role": "PPM Analyst", "company": "Mitsubishi Corporation", "highlights": ["PPM implementation", "Investment planning"]}
+    ],
+    "education": "BSc Civil Engineering, University of Tokyo",
+    "summary": "PS/PPM specialist with expertise in capital projects, investment planning, and project portfolio management."
+  },
+  {
+    "id": "CV013",
+    "name": "Ingrid Larsen",
+    "title": "SAP GRC/Security Consultant",
+    "years_experience": 11,
+    "location": "Copenhagen, Denmark",
+    "languages": ["Danish", "English", "Swedish"],
+    "skills": {
+      "SAP Modules": ["GRC AC", "GRC PC", "IAG", "IAS", "Security"],
+      "Technical": ["Role Design", "SoD Analysis", "Access Control", "Compliance"],
+      "Project/Architecture": ["GRC Implementation", "Security Architecture", "Audit Management"],
+      "Tools": ["SAP GRC AC", "SAP GRC PC", "SAP IAG", "SAP IAS"]
+    },
+    "certifications": ["SAP GRC Access Control", "SAP Security"],
+    "experience": [
+      {"role": "GRC Lead", "company": "Maersk", "highlights": ["GRC AC 12.0 rollout", "SoD rule optimization"]},
+      {"role": "Security Consultant", "company": "Novo Nordisk", "highlights": ["Role redesign", "IAS integration"]}
+    ],
+    "education": "MSc Information Security, DTU",
+    "summary": "GRC and security specialist with deep expertise in access control, compliance, and security architecture."
+  },
+  {
+    "id": "CV014",
+    "name": "David Kim",
+    "title": "SAP Integration Suite/CPI Consultant",
+    "years_experience": 7,
+    "location": "Seoul, South Korea",
+    "languages": ["Korean", "English"],
+    "skills": {
+      "SAP Modules": ["CPI", "Integration Suite", "API Management", "Event Mesh", "BTP"],
+      "Technical": ["REST", "SOAP", "GraphQL", "OAuth", "Microservices"],
+      "Project/Architecture": ["Cloud Integration", "API Strategy", "Event-Driven Architecture", "PI/PO Migration"],
+      "Tools": ["SAP Integration Suite", "SAP API Management", "SAP Event Mesh"]
+    },
+    "certifications": ["SAP Integration Suite", "SAP BTP Integration"],
+    "experience": [
+      {"role": "Integration Architect", "company": "Samsung Electronics", "highlights": ["PI/PO to CPI migration", "API Management rollout"]},
+      {"role": "CPI Developer", "company": "LG Chem", "highlights": ["Cloud integrations", "Event Mesh implementation"]}
+    ],
+    "education": "BSc Computer Engineering, KAIST",
+    "summary": "Integration specialist with expertise in CPI, API Management, and cloud-native integration patterns."
+  },
+  {
+    "id": "CV015",
+    "name": "Maria Rossi",
+    "title": "SAP Finance Transformation Lead",
+    "years_experience": 14,
+    "location": "Milan, Italy",
+    "languages": ["Italian", "English", "German"],
+    "skills": {
+      "SAP Modules": ["FI", "CO", "Central Finance", "Group Reporting", "S/4HANA Finance"],
+      "Technical": ["Finance Migration", "Consolidation", "Intercompany"],
+      "Project/Architecture": ["Finance Transformation", "S/4HANA Greenfield", "Brownfield Migration"],
+      "Tools": ["SAP BPC", "SAC", "SAP Group Reporting", "BTP"]
+    },
+    "certifications": ["SAP S/4HANA Finance", "SAP Central Finance"],
+    "experience": [
+      {"role": "Finance Transformation Lead", "company": "Enel", "highlights": ["Central Finance hub", "Group Reporting rollout"]},
+      {"role": "Senior FICO Consultant", "company": "Generali", "highlights": ["S/4HANA Finance migration", "CO redesign"]}
+    ],
+    "education": "MSc Accounting & Finance, Bocconi University",
+    "summary": "Finance transformation expert specializing in Central Finance, Group Reporting, and S/4HANA migrations."
+  },
+  {
+    "id": "CV016",
+    "name": "Andrei Popescu",
+    "title": "SAP PM/Asset Management Consultant",
+    "years_experience": 8,
+    "location": "Bucharest, Romania",
+    "languages": ["Romanian", "English"],
+    "skills": {
+      "SAP Modules": ["PM", "S/4HANA Asset Management", "AIN", "MM MRO"],
+      "Technical": ["Predictive Maintenance", "IoT Integration", "Asset Analytics"],
+      "Project/Architecture": ["Asset Management", "Maintenance Planning", "Plant Maintenance"],
+      "Tools": ["SAP AIN", "SAP PM", "SAP Predictive Maintenance", "Fiori"]
+    },
+    "certifications": ["SAP S/4HANA Asset Management", "SAP AIN"],
+    "experience": [
+      {"role": "PM Consultant", "company": "OMV Petrom", "highlights": ["PM implementation", "Predictive maintenance pilot"]},
+      {"role": "Maintenance Analyst", "company": "ArcelorMittal", "highlights": ["Maintenance optimization", "AIN rollout"]}
+    ],
+    "education": "BSc Mechanical Engineering, Politehnica University Bucharest",
+    "summary": "PM/Asset Management consultant with expertise in predictive maintenance and AIN implementations."
+  },
+  {
+    "id": "CV017",
+    "name": "Nathalie Dubois",
+    "title": "SAP Datasphere & SAC Planning Consultant",
+    "years_experience": 5,
+    "location": "Paris, France",
+    "languages": ["French", "English"],
+    "skills": {
+      "SAP Modules": ["Datasphere", "SAC", "HANA Cloud", "BTP"],
+      "Technical": ["Data Modeling", "Planning Functions", "Data Integration"],
+      "Project/Architecture": ["Business Planning", "Data Warehouse", "Cloud Analytics"],
+      "Tools": ["SAP Datasphere", "SAC Planning", "HANA Cloud", "SAP Analytics Cloud"]
+    },
+    "certifications": ["SAP Datasphere", "SAP Analytics Cloud Planning"],
+    "experience": [
+      {"role": "Datasphere Consultant", "company": "TotalEnergies", "highlights": ["Datasphere implementation", "Planning model design"]},
+      {"role": "BI Analyst", "company": "Carrefour", "highlights": ["SAC planning rollout", "HANA Cloud migration"]}
+    ],
+    "education": "MSc Data Science, École Polytechnique",
+    "summary": "Datasphere and SAC planning specialist with strong data modeling and business planning expertise."
+  },
+  {
+    "id": "CV018",
+    "name": "Omar Hassan",
+    "title": "SAP SD/CRM Consultant",
+    "years_experience": 9,
+    "location": "Riyadh, Saudi Arabia",
+    "languages": ["Arabic", "English"],
+    "skills": {
+      "SAP Modules": ["SD", "CRM", "C4C", "Service Cloud", "Sales Cloud"],
+      "Technical": ["OData", "REST APIs", "Integration"],
+      "Project/Architecture": ["Order-to-Cash", "Customer Engagement", "Omnichannel Sales"],
+      "Tools": ["SAP CRM", "SAP C4C", "SAP Sales Cloud", "SAP Service Cloud"]
+    },
+    "certifications": ["SAP Sales Cloud", "SAP Service Cloud"],
+    "experience": [
+      {"role": "SD/CRM Lead", "company": "SABIC", "highlights": ["CRM to C4C migration", "Omnichannel rollout"]},
+      {"role": "Sales Consultant", "company": "Al Rajhi Bank", "highlights": ["Sales Cloud implementation", "Service Cloud integration"]}
+    ],
+    "education": "BSc Business Administration, King Saud University",
+    "summary": "SD/CRM specialist with expertise in Sales Cloud, Service Cloud, and customer engagement solutions."
+  },
+  {
+    "id": "CV019",
+    "name": "Lukas Bauer",
+    "title": "SAP MM/SRM/CLM Consultant",
+    "years_experience": 13,
+    "location": "Vienna, Austria",
+    "languages": ["German", "English"],
+    "skills": {
+      "SAP Modules": ["MM", "SRM", "CLM", "Ariba Contracts", "S/4HANA Procurement"],
+      "Technical": ["Contract Management", "Sourcing", "Supplier Evaluation"],
+      "Project/Architecture": ["Procurement Transformation", "Contract Lifecycle", "Strategic Sourcing"],
+      "Tools": ["SAP CLM", "SAP Ariba Contracts", "SAP SRM", "SAP Fiori"]
+    },
+    "certifications": ["SAP S/4HANA Procurement", "SAP Ariba Contracts"],
+    "experience": [
+      {"role": "MM/CLM Lead", "company": "Red Bull", "highlights": ["CLM implementation", "Contract digitization"]},
+      {"role": "SRM Consultant", "company": "ÖBB", "highlights": ["SRM rollout", "Sourcing optimization"]}
+    ],
+    "education": "MSc Supply Chain Management, WU Vienna",
+    "summary": "MM/SRM/CLM specialist with deep procurement transformation and contract lifecycle management expertise."
+  },
+  {
+    "id": "CV020",
+    "name": "Chen Wei",
+    "title": "SAP Supply Chain Architect",
+    "years_experience": 16,
+    "location": "Shanghai, China",
+    "languages": ["Chinese", "English"],
+    "skills": {
+      "SAP Modules": ["IBP", "EWM", "TM", "MM", "SD", "PP", "GTS"],
+      "Technical": ["Supply Chain Design", "Network Optimization", "Integration"],
+      "Project/Architecture": ["Supply Chain Transformation", "End-to-End Logistics", "Global Rollouts"],
+      "Tools": ["SAP IBP", "SAP EWM", "SAP TM", "SAP GTS", "SAP Logistics Business Network"]
+    },
+    "certifications": ["SAP IBP", "SAP EWM", "SAP Transportation Management"],
+    "experience": [
+      {"role": "Supply Chain Architect", "company": "Haier", "highlights": ["Global IBP rollout", "EWM-TM integration"]},
+      {"role": "Senior SCM Consultant", "company": "Lenovo", "highlights": ["Supply chain transformation", "GTS compliance"]}
+    ],
+    "education": "MSc Industrial Engineering, Tsinghua University",
+    "summary": "Supply chain architect with comprehensive expertise across IBP, EWM, TM, and end-to-end logistics transformations."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "TND001",
+    "title": "S/4HANA Finance & Controlling Implementation",
+    "industry": "Financial Services",
+    "duration": "12 months",
+    "location": "Frankfurt, Germany",
+    "contract_type": "On-site",
+    "languages": ["German", "English"],
+    "seniority": "Senior",
+    "team_size": 4,
+    "description": "Leading bank requires experienced FICO consultant for S/4HANA Finance greenfield implementation. Project includes FI, CO, Central Finance setup, and integration with existing treasury systems.",
+    "required_skills": {
+      "mandatory": ["FI", "CO", "S/4HANA Finance"],
+      "optional": ["Central Finance", "BPC", "Group Reporting", "ABAP"]
+    },
+    "matching_profiles": ["CV001", "CV015"]
+  },
+  {
+    "id": "TND002",
+    "title": "SAP IBP Demand & Supply Planning Rollout",
+    "industry": "FMCG",
+    "duration": "18 months",
+    "location": "London, UK",
+    "contract_type": "Hybrid",
+    "languages": ["English"],
+    "seniority": "Senior",
+    "team_size": 3,
+    "description": "Global FMCG company seeks IBP expert for demand and supply planning implementation. Must have experience with DP, SNP, and S&OP processes.",
+    "required_skills": {
+      "mandatory": ["IBP", "DP", "SNP"],
+      "optional": ["APO", "PPDS", "MM", "SD"]
+    },
+    "matching_profiles": ["CV007", "CV020"]
+  },
+  {
+    "id": "TND003",
+    "title": "Extended Warehouse Management (EWM) Implementation",
+    "industry": "Logistics / 3PL",
+    "duration": "10 months",
+    "location": "Hamburg, Germany",
+    "contract_type": "On-site",
+    "languages": ["German", "English"],
+    "seniority": "Mid-Senior",
+    "team_size": 5,
+    "description": "Third-party logistics provider needs EWM specialist for warehouse automation project. Experience with RF configuration and MFS integration required.",
+    "required_skills": {
+      "mandatory": ["EWM", "WM"],
+      "optional": ["MM", "TM", "MFS", "Fiori"]
+    },
+    "matching_profiles": ["CV006", "CV011", "CV020"]
+  },
+  {
+    "id": "TND004",
+    "title": "SAP SuccessFactors Employee Central & IAS/IPS Setup",
+    "industry": "Financial Services",
+    "duration": "9 months",
+    "location": "Remote",
+    "contract_type": "Remote",
+    "languages": ["English"],
+    "seniority": "Mid-Senior",
+    "team_size": 2,
+    "description": "International bank requires SuccessFactors consultant for Employee Central global rollout with IAS/IPS integration for single sign-on and identity provisioning.",
+    "required_skills": {
+      "mandatory": ["SuccessFactors", "EC", "IAS", "IPS"],
+      "optional": ["HCM", "Payroll", "SAML", "SCIM"]
+    },
+    "matching_profiles": ["CV002"]
+  },
+  {
+    "id": "TND005",
+    "title": "BW/4HANA to Datasphere Migration",
+    "industry": "Transportation",
+    "duration": "14 months",
+    "location": "Warsaw, Poland",
+    "contract_type": "Hybrid",
+    "languages": ["English", "Polish"],
+    "seniority": "Senior",
+    "team_size": 4,
+    "description": "National railway company seeks analytics architect for BW/4HANA to Datasphere migration. SAC planning implementation included.",
+    "required_skills": {
+      "mandatory": ["BW/4HANA", "Datasphere", "SAC"],
+      "optional": ["HANA Cloud", "Snowflake", "Python"]
+    },
+    "matching_profiles": ["CV003", "CV017"]
+  },
+  {
+    "id": "TND006",
+    "title": "Ariba Source-to-Pay Transformation",
+    "industry": "Telecom",
+    "duration": "15 months",
+    "location": "Stockholm, Sweden",
+    "contract_type": "Hybrid",
+    "languages": ["English", "Swedish"],
+    "seniority": "Senior",
+    "team_size": 3,
+    "description": "Telecom operator requires Ariba consultant for source-to-pay transformation including Ariba Network, Sourcing, and Contracts modules with CIG integration.",
+    "required_skills": {
+      "mandatory": ["Ariba", "MM", "S/4HANA Procurement"],
+      "optional": ["CIG", "SRM", "Supplier Management"]
+    },
+    "matching_profiles": ["CV010", "CV019"]
+  },
+  {
+    "id": "TND007",
+    "title": "SAP GRC Access Control & Security Implementation",
+    "industry": "Insurance",
+    "duration": "8 months",
+    "location": "Copenhagen, Denmark",
+    "contract_type": "On-site",
+    "languages": ["English", "Danish"],
+    "seniority": "Senior",
+    "team_size": 2,
+    "description": "Insurance company needs GRC specialist for access control implementation including SoD analysis, role design, and IAS integration.",
+    "required_skills": {
+      "mandatory": ["GRC AC", "Security", "Role Design"],
+      "optional": ["GRC PC", "IAG", "IAS", "SoD"]
+    },
+    "matching_profiles": ["CV013"]
+  },
+  {
+    "id": "TND008",
+    "title": "Integration Suite PI/PO to CPI Migration",
+    "industry": "Healthcare",
+    "duration": "12 months",
+    "location": "Seoul, South Korea",
+    "contract_type": "Hybrid",
+    "languages": ["English", "Korean"],
+    "seniority": "Senior",
+    "team_size": 4,
+    "description": "Healthcare provider seeks integration architect for PI/PO to Integration Suite migration. API Management and Event Mesh implementation included.",
+    "required_skills": {
+      "mandatory": ["CPI", "Integration Suite", "API Management"],
+      "optional": ["Event Mesh", "BTP", "PI/PO", "Microservices"]
+    },
+    "matching_profiles": ["CV014"]
+  },
+  {
+    "id": "TND009",
+    "title": "SAP PP/QM Process Manufacturing Implementation",
+    "industry": "Chemical",
+    "duration": "11 months",
+    "location": "Dubai, UAE",
+    "contract_type": "On-site",
+    "languages": ["English", "Arabic"],
+    "seniority": "Mid-Senior",
+    "team_size": 3,
+    "description": "Chemical manufacturer requires PP/QM consultant for process manufacturing setup including PP-PI, quality inspection, and MES integration.",
+    "required_skills": {
+      "mandatory": ["PP", "QM", "PP-PI"],
+      "optional": ["MM", "PM", "MES", "IoT"]
+    },
+    "matching_profiles": ["CV008"]
+  },
+  {
+    "id": "TND010",
+    "title": "ABAP/RAP Custom Development for S/4HANA",
+    "industry": "Automotive",
+    "duration": "24 months",
+    "location": "Berlin, Germany",
+    "contract_type": "Hybrid",
+    "languages": ["German", "English"],
+    "seniority": "Senior",
+    "team_size": 6,
+    "description": "Automotive manufacturer needs ABAP developer for custom Fiori apps using RAP and BTP CAP. Side-by-side extension development for S/4HANA.",
+    "required_skills": {
+      "mandatory": ["ABAP", "RAP", "Fiori/UI5"],
+      "optional": ["BTP CAP", "OData", "TypeScript", "Node.js"]
+    },
+    "matching_profiles": ["CV009"]
+  },
+  {
+    "id": "TND011",
+    "title": "SAP Basis & RISE with SAP Migration",
+    "industry": "Consumer Goods",
+    "duration": "16 months",
+    "location": "Lisbon, Portugal",
+    "contract_type": "Hybrid",
+    "languages": ["English", "Portuguese"],
+    "seniority": "Senior",
+    "team_size": 4,
+    "description": "Consumer goods company requires Basis architect for RISE with SAP migration. BTP landscape setup and CI/CD pipeline implementation included.",
+    "required_skills": {
+      "mandatory": ["Basis", "RISE with SAP", "BTP"],
+      "optional": ["HANA", "Kubernetes", "CI/CD", "Solution Manager"]
+    },
+    "matching_profiles": ["CV005"]
+  },
+  {
+    "id": "TND012",
+    "title": "Central Finance Hub & Group Reporting Rollout",
+    "industry": "Energy",
+    "duration": "20 months",
+    "location": "Milan, Italy",
+    "contract_type": "On-site",
+    "languages": ["English", "Italian"],
+    "seniority": "Senior",
+    "team_size": 5,
+    "description": "Energy company seeks finance transformation expert for Central Finance hub implementation and Group Reporting rollout across multiple subsidiaries.",
+    "required_skills": {
+      "mandatory": ["Central Finance", "FI", "CO", "Group Reporting"],
+      "optional": ["S/4HANA Finance", "BPC", "SAC", "Intercompany"]
+    },
+    "matching_profiles": ["CV015", "CV001"]
+  },
+  {
+    "id": "TND013",
+    "title": "Transportation Management & Carrier Integration",
+    "industry": "Freight",
+    "duration": "10 months",
+    "location": "São Paulo, Brazil",
+    "contract_type": "On-site",
+    "languages": ["Portuguese", "English"],
+    "seniority": "Mid-Senior",
+    "team_size": 3,
+    "description": "Freight forwarding company needs TM specialist for transportation planning and carrier integration. EWM-TM integration experience required.",
+    "required_skills": {
+      "mandatory": ["TM", "EWM"],
+      "optional": ["MM", "SD", "GTS", "Freight Calculation"]
+    },
+    "matching_profiles": ["CV011", "CV020"]
+  },
+  {
+    "id": "TND014",
+    "title": "SAP PM & AIN Predictive Maintenance Implementation",
+    "industry": "Oil & Gas",
+    "duration": "12 months",
+    "location": "Bucharest, Romania",
+    "contract_type": "Hybrid",
+    "languages": ["English"],
+    "seniority": "Mid-Senior",
+    "team_size": 3,
+    "description": "Oil & gas operator requires PM consultant for asset management implementation with predictive maintenance and IoT integration using AIN.",
+    "required_skills": {
+      "mandatory": ["PM", "S/4HANA Asset Management", "AIN"],
+      "optional": ["Predictive Maintenance", "IoT", "MM MRO"]
+    },
+    "matching_profiles": ["CV016"]
+  },
+  {
+    "id": "TND015",
+    "title": "SAP SD & Sales Cloud Omnichannel Rollout",
+    "industry": "Beauty / Retail",
+    "duration": "10 months",
+    "location": "Paris, France",
+    "contract_type": "Hybrid",
+    "languages": ["French", "English"],
+    "seniority": "Mid-Senior",
+    "team_size": 4,
+    "description": "Beauty retailer seeks SD/CRM consultant for omnichannel sales rollout including Sales Cloud, Service Cloud, and C4C integration.",
+    "required_skills": {
+      "mandatory": ["SD", "Sales Cloud", "Service Cloud"],
+      "optional": ["CRM", "C4C", "OData", "Integration"]
+    },
+    "matching_profiles": ["CV018"]
+  },
+  {
+    "id": "TND016",
+    "title": "SAP PS Project Systems for Capital Projects",
+    "industry": "Utilities",
+    "duration": "12 months",
+    "location": "Tokyo, Japan",
+    "contract_type": "On-site",
+    "languages": ["Japanese", "English"],
+    "seniority": "Senior",
+    "team_size": 3,
+    "description": "Utility company requires PS consultant for capital projects management including WBS standardization, investment planning, and PPM integration.",
+    "required_skills": {
+      "mandatory": ["PS", "WBS Management", "Investment Planning"],
+      "optional": ["PPM", "FI", "CO", "MM"]
+    },
+    "matching_profiles": ["CV012"]
+  },
+  {
+    "id": "TND017",
+    "title": "MM/EWM/IBP Supply Chain Transformation",
+    "industry": "Automotive",
+    "duration": "24 months",
+    "location": "Shanghai, China",
+    "contract_type": "Hybrid",
+    "languages": ["English", "Chinese"],
+    "seniority": "Senior",
+    "team_size": 8,
+    "description": "Automotive manufacturer seeks supply chain architect for end-to-end transformation covering MM, EWM, and IBP with global rollout.",
+    "required_skills": {
+      "mandatory": ["MM", "EWM", "IBP"],
+      "optional": ["TM", "PP", "SD", "GTS", "Supply Chain Design"]
+    },
+    "matching_profiles": ["CV020", "CV007", "CV006"]
+  },
+  {
+    "id": "TND018",
+    "title": "Datasphere & Business Data Cloud for Banking",
+    "industry": "Banking",
+    "duration": "12 months",
+    "location": "Remote",
+    "contract_type": "Remote",
+    "languages": ["English"],
+    "seniority": "Senior",
+    "team_size": 4,
+    "description": "International bank requires Datasphere consultant for business data cloud implementation with SAC planning and HANA Cloud integration.",
+    "required_skills": {
+      "mandatory": ["Datasphere", "SAC", "HANA Cloud"],
+      "optional": ["BTP", "Data Modeling", "BW/4HANA"]
+    },
+    "matching_profiles": ["CV017", "CV003"]
+  },
+  {
+    "id": "TND019",
+    "title": "SAP MM & CLM Procurement Rollout",
+    "industry": "Insurance",
+    "duration": "9 months",
+    "location": "Vienna, Austria",
+    "contract_type": "Hybrid",
+    "languages": ["German", "English"],
+    "seniority": "Mid-Senior",
+    "team_size": 3,
+    "description": "Insurance company needs MM/CLM consultant for procurement transformation including contract lifecycle management and Ariba Contracts integration.",
+    "required_skills": {
+      "mandatory": ["MM", "CLM", "S/4HANA Procurement"],
+      "optional": ["Ariba Contracts", "SRM", "Contract Management"]
+    },
+    "matching_profiles": ["CV019"]
+  },
+  {
+    "id": "TND020",
+    "title": "S/4HANA Greenfield Full Suite Implementation (SME)",
+    "industry": "HVAC",
+    "duration": "18 months",
+    "location": "Frankfurt, Germany",
+    "contract_type": "On-site",
+    "languages": ["German", "English"],
+    "seniority": "Senior",
+    "team_size": 6,
+    "description": "SME in HVAC sector requires experienced consultants for S/4HANA greenfield implementation covering FI/CO, MM, SD, and PP modules.",
+    "required_skills": {
+      "mandatory": ["S/4HANA", "FI", "CO", "MM", "SD"],
+      "optional": ["PP", "Fiori", "ABAP", "Central Finance"]
+    },
+    "matching_profiles": ["CV001", "CV004", "CV006", "CV020"]
+  }
+]
